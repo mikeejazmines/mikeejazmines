@@ -1,55 +1,33 @@
-# Mikee Jazmines
+## Hi, I'm Mikee 👋
 
-Software engineer. I build useful software for the people and organizations who need it, and I use AI agents to build it faster and to check that it works.
+Software engineer who builds with AI agents, and builds the evals that keep them honest.
 
-Philippines · [LinkedIn](https://www.linkedin.com/in/mikee-jazmines-059b48bb/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mikee-jazmines-059b48bb/)
+[![agent-eval-harness](https://img.shields.io/badge/Featured-agent--eval--harness-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mikeejazmines/agent-eval-harness)
 
-## What I work on
+```python
+class Mikee:
+    role      = "Software Engineer"
+    location  = "Philippines"
+    builds    = ["AI agents", "evals", "web apps",
+                 "data APIs", "event-driven workers"]
+    ai_stack  = ["Claude", "OpenAI", "Grok"]
+    ships_on  = ["AWS", "Vercel", "Linux servers"]
+    worked_at = ["World Bank Group", "Hawk Labs", "Thinking Machines"]
+    studied   = ["BS CS @ Ateneo", "MA Intl Development @ Chulalongkorn"]
 
-- **AI agents and evals.** I run a small team of AI coding and ops agents across my own projects: they write code, review it, and check live services on a schedule. I test their output the way I test any other code, with fixed cases, clear scoring and a CI gate.
-- **Production systems, end to end.** Web apps, data APIs and event-driven workers, from schema design to deploy.
-- **Data that earns its place.** Pipelines, models and measurement, used to find out whether the software is doing its job.
+    def mission(self):
+        return "useful software for people and orgs who need it"
+```
 
-## Featured
+- 🧪 **[agent-eval-harness](https://github.com/mikeejazmines/agent-eval-harness)**: scores AI agent answers and fails CI when quality drops
+- 🌱 Building next: more open-source tools for AI agents
 
-**[agent-eval-harness](https://github.com/mikeejazmines/agent-eval-harness)** · Python, pytest, GitHub Actions
-
-Scores AI agent answers on 40 cases with rule-based checks and an LLM-as-judge rubric, compares models and prompt variants side by side, and fails CI when quality drops. It runs offline at $0 by default, with opt-in adapters for Anthropic and OpenAI-compatible APIs.
-
-<!-- Add each repo here once it is public:
-
-**[mcp-agent-tools](https://github.com/mikeejazmines/mcp-agent-tools)** · TypeScript, zod
-An MCP server that gives AI agents read-only tools over a public data source.
-
-**[agent-team-case-study](https://github.com/mikeejazmines/agent-team-case-study)**
-How I run a team of AI agents: the workflow, how quality is measured, and what broke and got fixed.
-
-**[coding-eval-task-sample](https://github.com/mikeejazmines/coding-eval-task-sample)** · Docker
-An AI coding task with a reproducible environment and a checker that rejects shortcut answers.
-
--->
-
-## Experience
-
-**Quantitative Analyst & Blockchain Developer** · Hawk Labs · 2021–2026
-Built products end to end: Solana smart contracts in Rust and Anchor, React/TypeScript/Next.js apps, PlanetScale SQL schemas, REST data APIs, AWS SNS event-driven workers, on-chain ingestion pipelines and calibrated ML prediction models.
-
-**Python Developer** · World Bank Group · 2020–2024 (intern in Washington, DC, 2019)
-Built and maintained daily financial data validation and processing pipelines. Cut script runtime by 80% with Python multiprocessing.
-
-**Data & BI Analyst** · Thinking Machines Data Science · 2020
-Built an Azure data warehouse for an international development organization and maintained BigQuery COVID-19 dashboards.
-
-**Freelance Developer** · 2017–present
-Websites, custom databases and Python and shell automation for clients.
-
-## Teaching and education
-
-- **Lecturer, Ateneo de Manila University** (2025–present): Intro to Programming and Databases, Blockchain Technologies, Decentralized Applications, ICT for Development
-- **Data Science Mentor, Eskwelabs** (2021): NLP, supervised ML, web scraping and Python APIs
-- **MA International Development Studies**, Chulalongkorn University (2024, GPAX 3.94)
-- **BS Computer Science**, Ateneo de Manila University (2019, cum laude). Thesis on multi-label NLP email classification, Samsung Research Excellence Award
-
-## Stack
-
-Python · TypeScript · React and Next.js · SQL and Postgres · AWS · BigQuery · GitHub Actions · Claude, OpenAI and Grok APIs
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=flat-square&logo=googlebigquery&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
